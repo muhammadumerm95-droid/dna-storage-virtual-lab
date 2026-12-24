@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "DNA Storage Virtual Lab: an in-silico testbed for encoding, random access, and decoding of DNA-stored data with OligoArk 0.6.0"
+type: software
+authors:
+  - name: "muhammadumerm95-droid"
+version: 1.0.0
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/muhammadumerm95-droid/dna-storage-virtual-lab"
+keywords:
+  - DNA data storage
+  - in-silico simulation
+  - Reed-Solomon codes
+  - erasure coding
+  - fountain codes
+  - consensus reconstruction
+  - reproducibility
+references:
+  - type: software
+    title: "OligoArk"
+    version: 0.6.0
+    license: MIT
+    url: "https://pypi.org/project/oligoark/0.6.0/"

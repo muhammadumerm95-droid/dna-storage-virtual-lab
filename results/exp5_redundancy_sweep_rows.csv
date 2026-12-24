@@ -1,0 +1,265 @@
+config_id,family,label,scheme,channel,chunk_size,rs_nsym,parity_group_size,fountain_redundancy,seed,recovered,verified_sha256,decode_seconds,total_seconds,read_count,input_strands,error_class,error
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,301,false,false,0.0682407,0.0710428,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,302,false,false,0.076112,0.0818209,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,303,false,false,0.0585906,0.0618932,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,304,false,false,0.0611136,0.0644213,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,305,false,false,0.0561619,0.0589427,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,306,false,false,0.0543648,0.0571596,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,307,false,false,0.071846,0.0747596,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,308,false,false,0.059846,0.0630345,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,309,false,false,0.0604387,0.0632657,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,310,false,false,0.0574182,0.0604193,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,311,false,false,0.0523155,0.0552422,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 4, 5, 6, 7, 8, 9, 10]"
+rs-0,rs_sweep,rs_nsym=0,none,sub_0.8pct,96,0,8,0.25,312,false,false,0.0523336,0.0553677,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,301,false,false,0.219878,0.223094,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,302,false,false,0.146412,0.151359,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 6, 9]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,303,false,false,0.170978,0.173715,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 4, 5, 6, 7]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,304,false,false,0.20314,0.205996,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 4, 5, 6, 7, 8, 9, 10]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,305,false,false,0.126491,0.129498,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 3, 4, 5, 7, 9]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,306,false,false,0.180354,0.183109,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 3, 4, 5, 6, 7, 9]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,307,false,false,0.174228,0.176228,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 3, 5, 6, 7, 8, 9]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,308,false,false,0.118924,0.121707,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 4, 5, 8, 10]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,309,false,false,0.22594,0.23037,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 2, 4, 5, 6, 7, 9, 10]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,310,false,false,0.1485,0.151635,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 2, 4, 6, 8, 9]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,311,false,false,0.146598,0.149269,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 2, 4, 5, 6, 7, 8, 10]"
+rs-4,rs_sweep,rs_nsym=4,none,sub_0.8pct,96,4,8,0.25,312,false,false,0.191894,0.194481,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,301,false,false,0.172644,0.175583,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 4, 6, 9, 10]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,302,false,false,0.195637,0.198901,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 3, 4, 6, 9]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,303,false,false,0.103043,0.106442,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 3, 5]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,304,false,false,0.0943704,0.0964181,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 6, 8, 10]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,305,false,false,0.0641126,0.0664386,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [3, 5]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,306,false,false,0.198442,0.200884,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 3, 4, 5, 6, 7]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,307,false,false,0.135512,0.13903,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 3, 5, 7]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,308,false,false,0.0685444,0.070972,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 5]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,309,false,false,0.119366,0.122537,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 6, 9]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,310,false,false,0.116001,0.118785,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 2, 4]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,311,false,false,0.0643077,0.0672053,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [5, 7]"
+rs-8,rs_sweep,rs_nsym=8,none,sub_0.8pct,96,8,8,0.25,312,false,false,0.161128,0.163808,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [3, 4, 7, 8, 10]"
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,301,true,true,0.0197652,0.0228076,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,302,true,true,0.0262983,0.0319772,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,303,true,true,0.0251657,0.0307722,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,304,false,false,0.154945,0.160466,11,11,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 8]"
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,305,true,true,0.0156217,0.0203223,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,306,true,true,0.0668338,0.0689683,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,307,true,true,0.0181737,0.0210339,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,308,true,true,0.0709563,0.0738824,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,309,true,true,0.0513246,0.0543117,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,310,false,false,0.0673548,0.0701168,11,11,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [2]
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,311,true,true,0.0137733,0.0166079,11,11,ok,
+rs-16,rs_sweep,rs_nsym=16,none,sub_0.8pct,96,16,8,0.25,312,false,false,0.0620244,0.0648088,11,11,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [7]
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,301,true,true,0.0270774,0.031456,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,302,true,true,0.0209531,0.0246307,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,303,true,true,0.0165842,0.019242,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,304,true,true,0.0205038,0.0232712,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,305,true,true,0.0236344,0.0262345,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,306,true,true,0.0765435,0.0810284,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,307,true,true,0.0486801,0.0510138,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,308,true,true,0.0182829,0.0215068,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,309,true,true,0.0185495,0.0215882,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,310,true,true,0.0186886,0.0216148,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,311,true,true,0.0181195,0.0211378,11,11,ok,
+rs-24,rs_sweep,rs_nsym=24,none,sub_0.8pct,96,24,8,0.25,312,true,true,0.0591012,0.0620766,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,301,true,true,0.07528,0.0785697,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,302,true,true,0.02589,0.0287311,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,303,true,true,0.0257616,0.0290059,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,304,true,true,0.0259087,0.029442,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,305,true,true,0.0248217,0.0281544,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,306,true,true,0.0235065,0.0268604,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,307,true,true,0.0421802,0.0451926,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,308,true,true,0.023548,0.0265168,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,309,true,true,0.0360187,0.0390135,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,310,true,true,0.0249095,0.0278047,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,311,true,true,0.0231566,0.0263301,11,11,ok,
+rs-32,rs_sweep,rs_nsym=32,none,sub_0.8pct,96,32,8,0.25,312,true,true,0.0834773,0.0864838,11,11,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,301,true,true,0.0051171,0.0084311,16,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,302,true,true,0.0068289,0.0131059,16,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,303,true,true,0.0046137,0.0076318,13,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,304,false,false,0.0049292,0.0083229,14,17,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [6]
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,305,true,true,0.0053277,0.0086714,14,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,306,true,true,0.0061621,0.01026,17,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,307,true,true,0.0050616,0.0084599,14,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,308,true,true,0.0047603,0.0079091,13,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,309,false,false,0.0054875,0.0090623,15,17,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1]"
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,310,true,true,0.00573,0.0096314,16,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,311,true,true,0.0051007,0.0084949,14,17,ok,
+xor-g2,parity_group_sweep,parity_group=2,xor,dropout_12pct,96,8,2,0.25,312,true,true,0.0040023,0.0119619,14,17,ok,
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,301,true,true,0.0051523,0.0081336,14,15,ok,
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,302,true,true,0.0051381,0.0084717,14,15,ok,
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,303,true,true,0.0044913,0.0076611,13,15,ok,
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,304,false,false,0.0042468,0.0068968,12,15,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [10]
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,305,true,true,0.0045379,0.0074946,12,15,ok,
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,306,true,true,0.0055263,0.0091456,15,15,ok,
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,307,false,false,0.0044086,0.0073019,12,15,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 2]"
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,308,false,false,0.0043394,0.0072234,12,15,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [7, 8]"
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,309,false,false,0.0050611,0.0081732,13,15,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1]"
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,310,true,true,0.0047056,0.0077183,14,15,ok,
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,311,false,false,0.0041941,0.0070379,12,15,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [9, 10]"
+xor-g3,parity_group_sweep,parity_group=3,xor,dropout_12pct,96,8,3,0.25,312,true,true,0.0041699,0.0069722,12,15,ok,
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,301,true,true,0.0047271,0.0078831,13,14,ok,
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,302,true,true,0.0051828,0.0082188,13,14,ok,
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,303,true,true,0.0044374,0.0074032,12,14,ok,
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,304,true,true,0.0044115,0.0073512,12,14,ok,
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,305,false,false,0.0039765,0.0066453,11,14,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [7]
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,306,true,true,0.0049055,0.0082467,14,14,ok,
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,307,false,false,0.0043221,0.0069691,11,14,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 2]"
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,308,false,false,0.0048216,0.0078506,11,14,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [7]
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,309,false,false,0.0053482,0.0093473,12,14,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1]"
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,310,true,true,0.0062946,0.0102806,13,14,ok,
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,311,false,false,0.0051041,0.008539,11,14,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [9, 10]"
+xor-g4,parity_group_sweep,parity_group=4,xor,dropout_12pct,96,8,4,0.25,312,true,true,0.0054273,0.009009,12,14,ok,
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,301,true,true,0.0054611,0.0092488,12,13,ok,
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,302,true,true,0.0063917,0.0099831,12,13,ok,
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,303,true,true,0.0051048,0.0084413,11,13,ok,
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,304,false,false,0.0047951,0.0084867,11,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [6, 10]"
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,305,false,false,0.004054,0.0066572,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [7, 9]"
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,306,true,true,0.0079557,0.011347,13,13,ok,
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,307,false,false,0.0041425,0.0067614,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 2]"
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,308,false,false,0.0064086,0.0091579,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [7, 8]"
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,309,false,false,0.0041334,0.0069733,11,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1]"
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,310,true,true,0.0070296,0.0108554,13,13,ok,
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,311,false,false,0.0036323,0.0059083,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [9, 10]"
+xor-g6,parity_group_sweep,parity_group=6,xor,dropout_12pct,96,8,6,0.25,312,true,true,0.0040969,0.0067113,11,13,ok,
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,301,true,true,0.0048745,0.0080655,12,13,ok,
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,302,true,true,0.0055043,0.0087535,12,13,ok,
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,303,false,false,0.0043341,0.0075051,11,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 7]"
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,304,true,true,0.0046576,0.0076962,11,13,ok,
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,305,false,false,0.0040221,0.0066588,10,13,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [9]
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,306,true,true,0.0052181,0.0087382,13,13,ok,
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,307,false,false,0.0039136,0.0065588,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 2, 7]"
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,308,false,false,0.0040237,0.0067226,10,13,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [8]
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,309,false,false,0.0043002,0.0072264,11,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1]"
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,310,true,true,0.00498,0.0084698,13,13,ok,
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,311,false,false,0.0038073,0.0061657,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [9, 10]"
+xor-g8,parity_group_sweep,parity_group=8,xor,dropout_12pct,96,8,8,0.25,312,true,true,0.0038116,0.0063337,11,13,ok,
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,301,true,true,0.0039059,0.006737,11,12,ok,
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,302,true,true,0.0040848,0.0068522,12,12,ok,
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,303,false,false,0.0032837,0.0055968,10,12,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 7]"
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,304,false,false,0.0034033,0.0056667,10,12,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [6, 10]"
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,305,false,false,0.0033606,0.006416,10,12,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [7, 9]"
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,306,true,true,0.0039743,0.0067419,12,12,ok,
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,307,false,false,0.0029445,0.0049643,9,12,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 2, 7]"
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,308,false,false,0.0033994,0.0057609,10,12,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [7, 8]"
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,309,false,false,0.0033755,0.0056505,10,12,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1]"
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,310,true,true,0.0041345,0.0068853,12,12,ok,
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,311,false,false,0.003123,0.0052352,9,12,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [5, 9, 10]"
+xor-g12,parity_group_sweep,parity_group=12,xor,dropout_12pct,96,8,12,0.25,312,false,false,0.0034037,0.0056658,10,12,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [8]
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,301,false,false,0.0042771,0.0073487,13,14,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [2]
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,302,true,true,0.0041765,0.0070883,13,14,ok,
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,303,false,false,0.0040297,0.0065623,12,14,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 7]"
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,304,false,false,0.004489,0.007349,12,14,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [6, 10]"
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,305,false,false,0.0040355,0.0065442,11,14,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [7]
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,306,true,true,0.0046233,0.0097106,14,14,ok,
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,307,false,false,0.0048738,0.0074955,11,14,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 7]"
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,308,false,false,0.0059503,0.0090934,11,14,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [7]
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,309,false,false,0.0054196,0.0089349,12,14,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [0]
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,310,true,true,0.0051644,0.0084808,13,14,ok,
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,311,false,false,0.0043107,0.0071171,11,14,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [5, 10]"
+fountain-0.25,fountain_sweep,fountain_redundancy=0.25,fountain,dropout_12pct,96,8,8,0.25,312,true,true,0.0046644,0.0075437,12,14,ok,
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,301,false,false,0.0058293,0.0097969,16,17,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [2]
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,302,true,true,0.0058196,0.0095652,16,17,ok,
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,303,false,false,0.0046264,0.0076594,13,17,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 7]"
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,304,false,false,0.0051237,0.0084433,14,17,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [6, 10]"
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,305,true,true,0.0050007,0.0086489,14,17,ok,
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,306,true,true,0.0061201,0.0100217,17,17,ok,
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,307,false,false,0.0061778,0.0094217,14,17,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [2]
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,308,false,false,0.004854,0.0078894,13,17,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [7]
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,309,true,true,0.0056902,0.009162,15,17,ok,
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,310,true,true,0.0057862,0.0096312,16,17,ok,
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,311,false,false,0.0054039,0.0086883,14,17,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [10]
+fountain-0.5,fountain_sweep,fountain_redundancy=0.5,fountain,dropout_12pct,96,8,8,0.5,312,true,true,0.0051673,0.008377,14,17,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,301,true,true,0.0085752,0.0135386,21,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,302,true,true,0.0079148,0.0127887,21,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,303,true,true,0.0070327,0.0111816,18,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,304,false,false,0.0065526,0.0106267,17,22,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [10]
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,305,true,true,0.0090205,0.0134229,19,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,306,true,true,0.0080401,0.0128943,21,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,307,true,true,0.0095259,0.0134347,17,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,308,true,true,0.0076101,0.011513,18,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,309,true,true,0.0079779,0.0128356,19,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,310,true,true,0.0085422,0.013885,21,22,ok,
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,311,false,false,0.0078499,0.0123851,18,22,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [10]
+fountain-1,fountain_sweep,fountain_redundancy=1,fountain,dropout_12pct,96,8,8,1,312,true,true,0.00838,0.0133174,19,22,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,301,true,true,0.018069,0.0275639,31,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,302,true,true,0.0177958,0.0292973,32,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,303,true,true,0.0141629,0.0232659,27,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,304,true,true,0.0142377,0.0202289,28,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,305,true,true,0.0243876,0.0368865,26,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,306,true,true,0.0120111,0.0240968,31,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,307,true,true,0.0088221,0.0141515,25,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,308,true,true,0.0144798,0.0209814,27,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,309,true,true,0.0145024,0.0211433,29,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,310,true,true,0.0131345,0.0214232,31,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,311,true,true,0.0126999,0.0197773,27,33,ok,
+fountain-2,fountain_sweep,fountain_redundancy=2,fountain,dropout_12pct,96,8,8,2,312,true,true,0.0117805,0.018953,28,33,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,301,true,true,0.0177327,0.0277832,42,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,302,true,true,0.0168035,0.0269761,42,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,303,true,true,0.0161185,0.0249361,37,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,304,true,true,0.0178414,0.0266463,36,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,305,true,true,0.0188438,0.028425,37,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,306,true,true,0.0251639,0.0378381,41,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,307,true,true,0.0181588,0.0275207,36,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,308,true,true,0.0165503,0.0254282,35,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,309,true,true,0.0178991,0.0273715,38,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,310,true,true,0.0188013,0.029209,40,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,311,true,true,0.0198585,0.0309902,37,44,ok,
+fountain-3,fountain_sweep,fountain_redundancy=3,fountain,dropout_12pct,96,8,8,3,312,true,true,0.0192987,0.0297633,37,44,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,301,true,true,0.0096929,0.016321,24,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,302,true,true,0.0099522,0.0159999,25,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,303,true,true,0.0102513,0.0166794,21,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,304,false,false,0.0109695,0.0165198,21,26,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [10]
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,305,true,true,0.0090375,0.0137971,21,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,306,true,true,0.0100457,0.0161268,25,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,307,true,true,0.0081823,0.013061,20,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,308,true,true,0.0105374,0.0155429,21,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,309,true,true,0.0100255,0.0158022,23,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,310,true,true,0.0116619,0.018734,25,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,311,true,true,0.0105036,0.0164334,21,26,ok,
+hybrid-g3-f1,hybrid_combo,"hybrid: group=3, fountain=1",hybrid,dropout_12pct,96,8,3,1,312,true,true,0.010466,0.0170129,23,26,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,301,true,true,0.0075451,0.0123364,19,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,302,true,true,0.006753,0.0113083,19,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,303,true,true,0.0058948,0.0095004,16,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,304,true,true,0.0064422,0.0102265,16,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,305,true,true,0.0063783,0.0102909,17,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,306,true,true,0.0067169,0.0110062,19,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,307,true,true,0.0064637,0.0103426,17,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,308,true,true,0.0058242,0.0093868,16,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,309,true,true,0.0065648,0.0104253,17,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,310,true,true,0.008006,0.0141669,19,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,311,true,true,0.0104747,0.0146432,17,20,ok,
+hybrid-g4-f0.5,hybrid_combo,"hybrid: group=4, fountain=0.5",hybrid,dropout_12pct,96,8,4,0.5,312,true,true,0.0061809,0.0099791,17,20,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,301,true,true,0.0098954,0.0152798,23,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,302,true,true,0.0091448,0.0148987,23,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,303,true,true,0.0079312,0.01238,20,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,304,true,true,0.0078364,0.0124455,19,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,305,true,true,0.0085676,0.0134077,20,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,306,true,true,0.0089918,0.0145187,23,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,307,true,true,0.0077014,0.0121781,19,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,308,true,true,0.0083624,0.0134188,19,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,309,true,true,0.009206,0.0147767,21,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,310,true,true,0.0100103,0.015932,23,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,311,true,true,0.0094064,0.0146072,20,24,ok,
+hybrid-g6-f1,hybrid_combo,"hybrid: group=6, fountain=1",hybrid,dropout_12pct,96,8,6,1,312,true,true,0.0103139,0.0157,21,24,ok,
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,301,false,false,0.179398,0.182988,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 4, 6, 9, 10]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,302,false,false,0.203681,0.207237,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 3, 4, 6]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,303,false,false,0.0964993,0.100102,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 3, 5]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,304,false,false,0.11063,0.113733,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 6, 8, 10]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,305,false,false,0.0739924,0.0776847,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [3, 5]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,306,false,false,0.212625,0.217047,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 3, 4, 5, 6, 7]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,307,false,false,0.169346,0.173024,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 3, 5, 7]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,308,false,false,0.101925,0.104363,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [2, 5]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,309,false,false,0.137546,0.140191,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1, 6, 9]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,310,false,false,0.114142,0.118132,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 2, 4]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,311,false,false,0.111597,0.114535,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [5, 7]"
+default-sub_0.8pct,baseline,"default XOR (group=8, rs=8)",xor,sub_0.8pct,96,8,8,0.25,312,false,false,0.192507,0.195392,13,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [3, 4, 7, 8, 10]"
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,301,true,true,0.0041897,0.0070741,12,13,ok,
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,302,true,true,0.0042254,0.0069921,12,13,ok,
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,303,false,false,0.0036231,0.0061819,11,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 7]"
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,304,true,true,0.0038182,0.0063682,11,13,ok,
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,305,false,false,0.0033976,0.0057578,10,13,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [9]
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,306,true,true,0.0042449,0.0071252,13,13,ok,
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,307,false,false,0.0032988,0.0055152,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [1, 2, 7]"
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,308,false,false,0.0033389,0.0055536,10,13,missing_data_strand_after_ecc,Archive is not recoverable; missing data strand(s): [8]
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,309,false,false,0.0035849,0.006054,11,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [0, 1]"
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,310,true,true,0.0042623,0.0071736,13,13,ok,
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,311,false,false,0.0034661,0.0057407,10,13,missing_data_strand_after_ecc,"Archive is not recoverable; missing data strand(s): [9, 10]"
+default-dropout_12pct,baseline,"default XOR (group=8, rs=8)",xor,dropout_12pct,96,8,8,0.25,312,true,true,0.0036641,0.0060723,11,13,ok,

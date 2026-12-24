@@ -1,0 +1,993 @@
+{
+  "experiment": "exp2_noise_tolerance",
+  "description": "Direct-decoding recovery rate vs redundancy scheme and simulated channel condition for a 2 KiB payload (single read copy per strand), plus a read-coverage sub-study under the hardest mixed channel.",
+  "payload_bytes": 2048,
+  "payload_seed": 42,
+  "payload_sha256": "42774e301ae426bb994fce7ea55b53f3365397b8d80b40fcfbeb2ed0828960c6",
+  "schemes": [
+    "none",
+    "xor",
+    "fountain",
+    "hybrid"
+  ],
+  "conditions": {
+    "clean": {},
+    "dropout_5pct": {
+      "dropout_rate": 0.05
+    },
+    "dropout_10pct": {
+      "dropout_rate": 0.1
+    },
+    "dropout_15pct": {
+      "dropout_rate": 0.15
+    },
+    "sub_0.2pct": {
+      "substitution_rate": 0.002
+    },
+    "sub_0.5pct": {
+      "substitution_rate": 0.005
+    },
+    "sub_1.0pct": {
+      "substitution_rate": 0.01
+    },
+    "drop10_sub0.5": {
+      "dropout_rate": 0.1,
+      "substitution_rate": 0.005
+    },
+    "drop20_sub0.5": {
+      "dropout_rate": 0.2,
+      "substitution_rate": 0.005
+    }
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "trials_per_cell": 12,
+  "decode_mode": "direct (recover_bytes)",
+  "coverage_condition": "drop20_sub0.5",
+  "coverage_levels": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "store": {
+    "none": {
+      "strand_count": 22,
+      "data_strands": 22,
+      "parity_strands": 0,
+      "fountain_strands": 0,
+      "encoded_nucleotides": 10568,
+      "overhead_ratio": 1.290039
+    },
+    "xor": {
+      "strand_count": 25,
+      "data_strands": 22,
+      "parity_strands": 3,
+      "fountain_strands": 0,
+      "encoded_nucleotides": 12044,
+      "overhead_ratio": 1.470215
+    },
+    "fountain": {
+      "strand_count": 28,
+      "data_strands": 22,
+      "parity_strands": 0,
+      "fountain_strands": 6,
+      "encoded_nucleotides": 13520,
+      "overhead_ratio": 1.650391
+    },
+    "hybrid": {
+      "strand_count": 31,
+      "data_strands": 22,
+      "parity_strands": 3,
+      "fountain_strands": 6,
+      "encoded_nucleotides": 14996,
+      "overhead_ratio": 1.830566
+    }
+  },
+  "main_summary": [
+    {
+      "scheme": "none",
+      "condition": "clean",
+      "trials": 12,
+      "successes": 12,
+      "failures": 0,
+      "recovery_rate": 1.0,
+      "ci95_low": 0.7575,
+      "ci95_high": 1.0,
+      "median_decode_seconds": 0.008589,
+      "mean_total_seconds": 0.014092,
+      "mean_reads": 22.0,
+      "dominant_failure": "",
+      "failure_counts": {}
+    },
+    {
+      "scheme": "none",
+      "condition": "dropout_5pct",
+      "trials": 12,
+      "successes": 3,
+      "failures": 9,
+      "recovery_rate": 0.25,
+      "ci95_low": 0.0889,
+      "ci95_high": 0.5323,
+      "median_decode_seconds": 0.007234,
+      "mean_total_seconds": 0.012608,
+      "mean_reads": 20.83,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 9
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "dropout_10pct",
+      "trials": 12,
+      "successes": 2,
+      "failures": 10,
+      "recovery_rate": 0.1667,
+      "ci95_low": 0.047,
+      "ci95_high": 0.448,
+      "median_decode_seconds": 0.006794,
+      "mean_total_seconds": 0.011313,
+      "mean_reads": 20.25,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 10
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "dropout_15pct",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.00663,
+      "mean_total_seconds": 0.011471,
+      "mean_reads": 18.5,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "sub_0.2pct",
+      "trials": 12,
+      "successes": 11,
+      "failures": 1,
+      "recovery_rate": 0.9167,
+      "ci95_low": 0.6461,
+      "ci95_high": 0.9851,
+      "median_decode_seconds": 0.011308,
+      "mean_total_seconds": 0.018705,
+      "mean_reads": 22.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 1
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "sub_0.5pct",
+      "trials": 12,
+      "successes": 2,
+      "failures": 10,
+      "recovery_rate": 0.1667,
+      "ci95_low": 0.047,
+      "ci95_high": 0.448,
+      "median_decode_seconds": 0.056278,
+      "mean_total_seconds": 0.070264,
+      "mean_reads": 22.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 10
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "sub_1.0pct",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.329802,
+      "mean_total_seconds": 0.329986,
+      "mean_reads": 22.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "drop10_sub0.5",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.064298,
+      "mean_total_seconds": 0.066337,
+      "mean_reads": 20.08,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "drop20_sub0.5",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.039711,
+      "mean_total_seconds": 0.050194,
+      "mean_reads": 17.75,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "clean",
+      "trials": 12,
+      "successes": 12,
+      "failures": 0,
+      "recovery_rate": 1.0,
+      "ci95_low": 0.7575,
+      "ci95_high": 1.0,
+      "median_decode_seconds": 0.009227,
+      "mean_total_seconds": 0.015425,
+      "mean_reads": 25.0,
+      "dominant_failure": "",
+      "failure_counts": {}
+    },
+    {
+      "scheme": "xor",
+      "condition": "dropout_5pct",
+      "trials": 12,
+      "successes": 10,
+      "failures": 2,
+      "recovery_rate": 0.8333,
+      "ci95_low": 0.552,
+      "ci95_high": 0.953,
+      "median_decode_seconds": 0.008367,
+      "mean_total_seconds": 0.014351,
+      "mean_reads": 23.83,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 2
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "dropout_10pct",
+      "trials": 12,
+      "successes": 7,
+      "failures": 5,
+      "recovery_rate": 0.5833,
+      "ci95_low": 0.3195,
+      "ci95_high": 0.8067,
+      "median_decode_seconds": 0.007999,
+      "mean_total_seconds": 0.013659,
+      "mean_reads": 23.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 5
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "dropout_15pct",
+      "trials": 12,
+      "successes": 4,
+      "failures": 8,
+      "recovery_rate": 0.3333,
+      "ci95_low": 0.1381,
+      "ci95_high": 0.6094,
+      "median_decode_seconds": 0.008236,
+      "mean_total_seconds": 0.013304,
+      "mean_reads": 21.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 8
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "sub_0.2pct",
+      "trials": 12,
+      "successes": 12,
+      "failures": 0,
+      "recovery_rate": 1.0,
+      "ci95_low": 0.7575,
+      "ci95_high": 1.0,
+      "median_decode_seconds": 0.013587,
+      "mean_total_seconds": 0.023307,
+      "mean_reads": 25.0,
+      "dominant_failure": "",
+      "failure_counts": {}
+    },
+    {
+      "scheme": "xor",
+      "condition": "sub_0.5pct",
+      "trials": 12,
+      "successes": 8,
+      "failures": 4,
+      "recovery_rate": 0.6667,
+      "ci95_low": 0.3906,
+      "ci95_high": 0.8619,
+      "median_decode_seconds": 0.0711,
+      "mean_total_seconds": 0.086268,
+      "mean_reads": 25.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 4
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "sub_1.0pct",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.375381,
+      "mean_total_seconds": 0.405256,
+      "mean_reads": 25.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "drop10_sub0.5",
+      "trials": 12,
+      "successes": 3,
+      "failures": 9,
+      "recovery_rate": 0.25,
+      "ci95_low": 0.0889,
+      "ci95_high": 0.5323,
+      "median_decode_seconds": 0.069948,
+      "mean_total_seconds": 0.074415,
+      "mean_reads": 22.92,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 9
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "drop20_sub0.5",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.040713,
+      "mean_total_seconds": 0.055806,
+      "mean_reads": 20.17,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "clean",
+      "trials": 12,
+      "successes": 12,
+      "failures": 0,
+      "recovery_rate": 1.0,
+      "ci95_low": 0.7575,
+      "ci95_high": 1.0,
+      "median_decode_seconds": 0.010113,
+      "mean_total_seconds": 0.017919,
+      "mean_reads": 28.0,
+      "dominant_failure": "",
+      "failure_counts": {}
+    },
+    {
+      "scheme": "fountain",
+      "condition": "dropout_5pct",
+      "trials": 12,
+      "successes": 7,
+      "failures": 5,
+      "recovery_rate": 0.5833,
+      "ci95_low": 0.3195,
+      "ci95_high": 0.8067,
+      "median_decode_seconds": 0.010076,
+      "mean_total_seconds": 0.017193,
+      "mean_reads": 26.75,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 5
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "dropout_10pct",
+      "trials": 12,
+      "successes": 3,
+      "failures": 9,
+      "recovery_rate": 0.25,
+      "ci95_low": 0.0889,
+      "ci95_high": 0.5323,
+      "median_decode_seconds": 0.010716,
+      "mean_total_seconds": 0.017697,
+      "mean_reads": 25.75,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 9
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "dropout_15pct",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.008054,
+      "mean_total_seconds": 0.01338,
+      "mean_reads": 23.25,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "sub_0.2pct",
+      "trials": 12,
+      "successes": 12,
+      "failures": 0,
+      "recovery_rate": 1.0,
+      "ci95_low": 0.7575,
+      "ci95_high": 1.0,
+      "median_decode_seconds": 0.015837,
+      "mean_total_seconds": 0.027206,
+      "mean_reads": 28.0,
+      "dominant_failure": "",
+      "failure_counts": {}
+    },
+    {
+      "scheme": "fountain",
+      "condition": "sub_0.5pct",
+      "trials": 12,
+      "successes": 4,
+      "failures": 8,
+      "recovery_rate": 0.3333,
+      "ci95_low": 0.1381,
+      "ci95_high": 0.6094,
+      "median_decode_seconds": 0.074633,
+      "mean_total_seconds": 0.096448,
+      "mean_reads": 28.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 8
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "sub_1.0pct",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.42037,
+      "mean_total_seconds": 0.43533,
+      "mean_reads": 28.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "drop10_sub0.5",
+      "trials": 12,
+      "successes": 1,
+      "failures": 11,
+      "recovery_rate": 0.0833,
+      "ci95_low": 0.0149,
+      "ci95_high": 0.3539,
+      "median_decode_seconds": 0.079541,
+      "mean_total_seconds": 0.093064,
+      "mean_reads": 25.75,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 11
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "drop20_sub0.5",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.050442,
+      "mean_total_seconds": 0.067161,
+      "mean_reads": 22.58,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "clean",
+      "trials": 12,
+      "successes": 12,
+      "failures": 0,
+      "recovery_rate": 1.0,
+      "ci95_low": 0.7575,
+      "ci95_high": 1.0,
+      "median_decode_seconds": 0.011218,
+      "mean_total_seconds": 0.019544,
+      "mean_reads": 31.0,
+      "dominant_failure": "",
+      "failure_counts": {}
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "dropout_5pct",
+      "trials": 12,
+      "successes": 11,
+      "failures": 1,
+      "recovery_rate": 0.9167,
+      "ci95_low": 0.6461,
+      "ci95_high": 0.9851,
+      "median_decode_seconds": 0.011089,
+      "mean_total_seconds": 0.018765,
+      "mean_reads": 29.67,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 1
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "dropout_10pct",
+      "trials": 12,
+      "successes": 9,
+      "failures": 3,
+      "recovery_rate": 0.75,
+      "ci95_low": 0.4677,
+      "ci95_high": 0.9111,
+      "median_decode_seconds": 0.01103,
+      "mean_total_seconds": 0.01828,
+      "mean_reads": 28.42,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 3
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "dropout_15pct",
+      "trials": 12,
+      "successes": 4,
+      "failures": 8,
+      "recovery_rate": 0.3333,
+      "ci95_low": 0.1381,
+      "ci95_high": 0.6094,
+      "median_decode_seconds": 0.010854,
+      "mean_total_seconds": 0.019338,
+      "mean_reads": 26.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 8
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "sub_0.2pct",
+      "trials": 12,
+      "successes": 12,
+      "failures": 0,
+      "recovery_rate": 1.0,
+      "ci95_low": 0.7575,
+      "ci95_high": 1.0,
+      "median_decode_seconds": 0.016791,
+      "mean_total_seconds": 0.028046,
+      "mean_reads": 31.0,
+      "dominant_failure": "",
+      "failure_counts": {}
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "sub_0.5pct",
+      "trials": 12,
+      "successes": 9,
+      "failures": 3,
+      "recovery_rate": 0.75,
+      "ci95_low": 0.4677,
+      "ci95_high": 0.9111,
+      "median_decode_seconds": 0.07177,
+      "mean_total_seconds": 0.093213,
+      "mean_reads": 31.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 3
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "sub_1.0pct",
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.463429,
+      "mean_total_seconds": 0.478727,
+      "mean_reads": 31.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "drop10_sub0.5",
+      "trials": 12,
+      "successes": 7,
+      "failures": 5,
+      "recovery_rate": 0.5833,
+      "ci95_low": 0.3195,
+      "ci95_high": 0.8067,
+      "median_decode_seconds": 0.081144,
+      "mean_total_seconds": 0.098598,
+      "mean_reads": 28.42,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 5
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "drop20_sub0.5",
+      "trials": 12,
+      "successes": 3,
+      "failures": 9,
+      "recovery_rate": 0.25,
+      "ci95_low": 0.0889,
+      "ci95_high": 0.5323,
+      "median_decode_seconds": 0.053507,
+      "mean_total_seconds": 0.075311,
+      "mean_reads": 25.17,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 9
+      }
+    }
+  ],
+  "coverage_summary": [
+    {
+      "scheme": "none",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 1,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.047368,
+      "mean_total_seconds": 0.059145,
+      "mean_reads": 17.75,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 2,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.116952,
+      "mean_total_seconds": 0.127546,
+      "mean_reads": 34.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 4,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.251166,
+      "mean_total_seconds": 0.289699,
+      "mean_reads": 71.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "none",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 8,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.518896,
+      "mean_total_seconds": 0.576617,
+      "mean_reads": 135.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 1,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.044714,
+      "mean_total_seconds": 0.058663,
+      "mean_reads": 20.17,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 2,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.155298,
+      "mean_total_seconds": 0.159369,
+      "mean_reads": 38.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 4,
+      "trials": 12,
+      "successes": 4,
+      "failures": 8,
+      "recovery_rate": 0.3333,
+      "ci95_low": 0.1381,
+      "ci95_high": 0.6094,
+      "median_decode_seconds": 0.297356,
+      "mean_total_seconds": 0.337544,
+      "mean_reads": 81.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 8
+      }
+    },
+    {
+      "scheme": "xor",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 8,
+      "trials": 12,
+      "successes": 2,
+      "failures": 10,
+      "recovery_rate": 0.1667,
+      "ci95_low": 0.047,
+      "ci95_high": 0.448,
+      "median_decode_seconds": 0.582212,
+      "mean_total_seconds": 0.640782,
+      "mean_reads": 157.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 10
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 1,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.04709,
+      "mean_total_seconds": 0.068983,
+      "mean_reads": 22.58,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 2,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.185922,
+      "mean_total_seconds": 0.190774,
+      "mean_reads": 43.17,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 4,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.329578,
+      "mean_total_seconds": 0.365276,
+      "mean_reads": 92.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "fountain",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 8,
+      "trials": 12,
+      "successes": 0,
+      "failures": 12,
+      "recovery_rate": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.2425,
+      "median_decode_seconds": 0.644615,
+      "mean_total_seconds": 0.731027,
+      "mean_reads": 177.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 12
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 1,
+      "trials": 12,
+      "successes": 3,
+      "failures": 9,
+      "recovery_rate": 0.25,
+      "ci95_low": 0.0889,
+      "ci95_high": 0.5323,
+      "median_decode_seconds": 0.057234,
+      "mean_total_seconds": 0.077597,
+      "mean_reads": 25.17,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 9
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 2,
+      "trials": 12,
+      "successes": 2,
+      "failures": 10,
+      "recovery_rate": 0.1667,
+      "ci95_low": 0.047,
+      "ci95_high": 0.448,
+      "median_decode_seconds": 0.194434,
+      "mean_total_seconds": 0.198031,
+      "mean_reads": 48.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 10
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 4,
+      "trials": 12,
+      "successes": 5,
+      "failures": 7,
+      "recovery_rate": 0.4167,
+      "ci95_low": 0.1933,
+      "ci95_high": 0.6805,
+      "median_decode_seconds": 0.354794,
+      "mean_total_seconds": 0.41868,
+      "mean_reads": 103.33,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 7
+      }
+    },
+    {
+      "scheme": "hybrid",
+      "condition": "drop20_sub0.5",
+      "copies_per_strand": 8,
+      "trials": 12,
+      "successes": 4,
+      "failures": 8,
+      "recovery_rate": 0.3333,
+      "ci95_low": 0.1381,
+      "ci95_high": 0.6094,
+      "median_decode_seconds": 0.67754,
+      "mean_total_seconds": 0.797922,
+      "mean_reads": 194.0,
+      "dominant_failure": "missing_data_strand_after_ecc",
+      "failure_counts": {
+        "missing_data_strand_after_ecc": 8
+      }
+    }
+  ],
+  "integrity_invariant_recovered_equals_verified_sha256": true,
+  "rows_file": "exp2_noise_tolerance_rows.csv",
+  "coverage_rows_file": "exp2_noise_tolerance_coverage_rows.csv",
+  "wall_seconds": 98.199
+}

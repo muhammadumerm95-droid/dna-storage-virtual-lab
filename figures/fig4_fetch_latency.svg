@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Clean-channel fetch latency scales linearly with payload size">
+<rect x="0" y="0" width="960" height="560" fill="#ffffff"/>
+<text x="480.0" y="32" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#0f172a">Clean-channel fetch latency scales linearly with payload size</text>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#334155"><rect x="86.0" y="49.0" width="12" height="12" rx="2" fill="#0f766e"/><text x="104.0" y="59.0">Total fetch</text><rect x="219.2" y="49.0" width="12" height="12" rx="2" fill="#d97706"/><text x="237.2" y="59.0">Decode</text><rect x="316.4" y="49.0" width="12" height="12" rx="2" fill="#2563eb"/><text x="334.4" y="59.0">Read simulation</text></g>
+<line x1="86" y1="437.4" x2="924" y2="437.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="76" y="441.4" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">1e0</text>
+<line x1="86" y1="317.4" x2="924" y2="317.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="76" y="321.4" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">1e1</text>
+<line x1="86" y1="197.4" x2="924" y2="197.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="76" y="201.4" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">1e2</text>
+<line x1="86.0" y1="92" x2="86.0" y2="462" stroke="#eef2f7" stroke-width="1"/>
+<text x="86.0" y="484" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">256</text>
+<line x1="295.5" y1="92" x2="295.5" y2="462" stroke="#eef2f7" stroke-width="1"/>
+<text x="295.5" y="484" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">1K</text>
+<line x1="505.0" y1="92" x2="505.0" y2="462" stroke="#eef2f7" stroke-width="1"/>
+<text x="505.0" y="484" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">4K</text>
+<line x1="714.5" y1="92" x2="714.5" y2="462" stroke="#eef2f7" stroke-width="1"/>
+<text x="714.5" y="484" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">16K</text>
+<line x1="924.0" y1="92" x2="924.0" y2="462" stroke="#eef2f7" stroke-width="1"/>
+<text x="924.0" y="484" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">64K</text>
+<line x1="86" y1="92" x2="86" y2="462" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="86" y1="462" x2="924" y2="462" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="505.0" y="520" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#334155">Payload size (bytes, log scale)</text>
+<text x="22" y="277.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#334155" transform="rotate(-90 22 277.0)">Median latency (ms, log scale)</text>
+<path d="M86.0,388.4 L295.5,333.3 L505.0,262.5 L714.5,191.3 L924.0,113.1" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.0" cy="388.4" r="4.6" fill="#ffffff" stroke="#0f766e" stroke-width="2.4"/>
+<circle cx="295.5" cy="333.3" r="4.6" fill="#ffffff" stroke="#0f766e" stroke-width="2.4"/>
+<circle cx="505.0" cy="262.5" r="4.6" fill="#ffffff" stroke="#0f766e" stroke-width="2.4"/>
+<circle cx="714.5" cy="191.3" r="4.6" fill="#ffffff" stroke="#0f766e" stroke-width="2.4"/>
+<circle cx="924.0" cy="113.1" r="4.6" fill="#ffffff" stroke="#0f766e" stroke-width="2.4"/>
+<path d="M86.0,414.5 L295.5,360.2 L505.0,290.9 L714.5,218.8 L924.0,138.7" fill="none" stroke="#d97706" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.0" cy="414.5" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="2.4"/>
+<circle cx="295.5" cy="360.2" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="2.4"/>
+<circle cx="505.0" cy="290.9" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="2.4"/>
+<circle cx="714.5" cy="218.8" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="2.4"/>
+<circle cx="924.0" cy="138.7" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="2.4"/>
+<path d="M86.0,437.5 L295.5,380.6 L505.0,307.7 L714.5,238.5 L924.0,162.5" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.0" cy="437.5" r="4.6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="295.5" cy="380.6" r="4.6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="505.0" cy="307.7" r="4.6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="714.5" cy="238.5" r="4.6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="924.0" cy="162.5" r="4.6" fill="#ffffff" stroke="#2563eb" stroke-width="2.4"/>
+<text x="86" y="538" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">Default XOR archive; 2-5 repeats per size; pure-Python wall-clock. Lookup is below 0.01 ms and not visible at this scale. Decode is ~60% of fetch</text>
+<text x="86" y="552" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">time.</text>
+</svg>

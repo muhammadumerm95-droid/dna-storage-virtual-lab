@@ -1,0 +1,194 @@
+
+=== exp1: Encoding cost, overhead, and sequence quality by payload size and redundancy scheme ===
+  [exp1]    256 B none     strands=   3 overhead=1.316 encode=0.041s
+  [exp1]    256 B xor      strands=   4 overhead=1.797 encode=0.056s
+  [exp1]    256 B fountain strands=   4 overhead=1.797 encode=0.057s
+  [exp1]    256 B hybrid   strands=   5 overhead=2.277 encode=0.079s
+  [exp1]   1024 B none     strands=  11 overhead=1.290 encode=0.155s
+  [exp1]   1024 B xor      strands=  13 overhead=1.530 encode=0.183s
+  [exp1]   1024 B fountain strands=  14 overhead=1.650 encode=0.192s
+  [exp1]   1024 B hybrid   strands=  16 overhead=1.891 encode=0.292s
+  [exp1]   4096 B none     strands=  43 overhead=1.283 encode=0.864s
+  [exp1]   4096 B xor      strands=  49 overhead=1.464 encode=0.973s
+  [exp1]   4096 B fountain strands=  54 overhead=1.614 encode=1.016s
+  [exp1]   4096 B hybrid   strands=  60 overhead=1.794 encode=1.039s
+  [exp1]  16384 B none     strands= 171 overhead=1.282 encode=2.824s
+  [exp1]  16384 B xor      strands= 193 overhead=1.447 encode=2.742s
+  [exp1]  16384 B fountain strands= 214 overhead=1.605 encode=3.149s
+  [exp1]  16384 B hybrid   strands= 236 overhead=1.770 encode=4.196s
+  [exp1]  65536 B none     strands= 683 overhead=1.281 encode=13.616s
+  [exp1]  65536 B xor      strands= 769 overhead=1.443 encode=14.890s
+  [exp1]  65536 B fountain strands= 854 overhead=1.602 encode=16.202s
+  [exp1]  65536 B hybrid   strands= 940 overhead=1.764 encode=18.419s
+=== exp1 finished in 108.54 s ===
+
+=== exp2: Noise-tolerance matrix of redundancy schemes and read-coverage sub-study ===
+  [exp2] stored none     strands=22 overhead=1.290
+  [exp2] stored xor      strands=25 overhead=1.470
+  [exp2] stored fountain strands=28 overhead=1.650
+  [exp2] stored hybrid   strands=31 overhead=1.831
+  [exp2] none     clean              12/12 recovered
+  [exp2] none     dropout_5pct        3/12 recovered
+  [exp2] none     dropout_10pct       2/12 recovered
+  [exp2] none     dropout_15pct       0/12 recovered
+  [exp2] none     sub_0.2pct         11/12 recovered
+  [exp2] none     sub_0.5pct          2/12 recovered
+  [exp2] none     sub_1.0pct          0/12 recovered
+  [exp2] none     drop10_sub0.5       0/12 recovered
+  [exp2] none     drop20_sub0.5       0/12 recovered
+  [exp2] xor      clean              12/12 recovered
+  [exp2] xor      dropout_5pct       10/12 recovered
+  [exp2] xor      dropout_10pct       7/12 recovered
+  [exp2] xor      dropout_15pct       4/12 recovered
+  [exp2] xor      sub_0.2pct         12/12 recovered
+  [exp2] xor      sub_0.5pct          8/12 recovered
+  [exp2] xor      sub_1.0pct          0/12 recovered
+  [exp2] xor      drop10_sub0.5       3/12 recovered
+  [exp2] xor      drop20_sub0.5       0/12 recovered
+  [exp2] fountain clean              12/12 recovered
+  [exp2] fountain dropout_5pct        7/12 recovered
+  [exp2] fountain dropout_10pct       3/12 recovered
+  [exp2] fountain dropout_15pct       0/12 recovered
+  [exp2] fountain sub_0.2pct         12/12 recovered
+  [exp2] fountain sub_0.5pct          4/12 recovered
+  [exp2] fountain sub_1.0pct          0/12 recovered
+  [exp2] fountain drop10_sub0.5       1/12 recovered
+  [exp2] fountain drop20_sub0.5       0/12 recovered
+  [exp2] hybrid   clean              12/12 recovered
+  [exp2] hybrid   dropout_5pct       11/12 recovered
+  [exp2] hybrid   dropout_10pct       9/12 recovered
+  [exp2] hybrid   dropout_15pct       4/12 recovered
+  [exp2] hybrid   sub_0.2pct         12/12 recovered
+  [exp2] hybrid   sub_0.5pct          9/12 recovered
+  [exp2] hybrid   sub_1.0pct          0/12 recovered
+  [exp2] hybrid   drop10_sub0.5       7/12 recovered
+  [exp2] hybrid   drop20_sub0.5       3/12 recovered
+  [exp2] coverage none     copies=1  0/12 recovered
+  [exp2] coverage none     copies=2  0/12 recovered
+  [exp2] coverage none     copies=4  0/12 recovered
+  [exp2] coverage none     copies=8  0/12 recovered
+  [exp2] coverage xor      copies=1  0/12 recovered
+  [exp2] coverage xor      copies=2  0/12 recovered
+  [exp2] coverage xor      copies=4  4/12 recovered
+  [exp2] coverage xor      copies=8  2/12 recovered
+  [exp2] coverage fountain copies=1  0/12 recovered
+  [exp2] coverage fountain copies=2  0/12 recovered
+  [exp2] coverage fountain copies=4  0/12 recovered
+  [exp2] coverage fountain copies=8  0/12 recovered
+  [exp2] coverage hybrid   copies=1  3/12 recovered
+  [exp2] coverage hybrid   copies=2  2/12 recovered
+  [exp2] coverage hybrid   copies=4  5/12 recovered
+  [exp2] coverage hybrid   copies=8  4/12 recovered
+=== exp2 finished in 98.22 s ===
+
+=== exp3: Direct decoding vs consensus reconstruction on substitution/indel reads ===
+  [exp3] controlled_substitution rep=1 len=256 reads=6
+  [exp3] controlled_substitution rep=2 len=232 reads=6
+  [exp3] controlled_indel rep=1 len=256 reads=8
+  [exp3] controlled_indel rep=2 len=236 reads=8
+  [exp3] channel_indel len=268 reads=6
+=== exp3 finished in 37.69 s ===
+
+=== exp4: Fetch latency scaling and random access vs full-pool scan ===
+  [exp4A]    256 B strands=   4 total_med=2.56 ms decode_med=1.55 ms read_med=1.00 ms
+  [exp4A]   1024 B strands=  13 total_med=7.37 ms decode_med=4.40 ms read_med=2.97 ms
+  [exp4A]   4096 B strands=  49 total_med=28.66 ms decode_med=16.63 ms read_med=12.03 ms
+  [exp4A]  16384 B strands= 193 total_med=112.30 ms decode_med=66.35 ms read_med=45.42 ms
+  [exp4A]  65536 B strands= 769 total_med=503.84 ms decode_med=308.32 ms read_med=195.51 ms
+  [exp4B] objects=12x4096B single_mean=30.48 ms full_scan=341.79 ms speedup=11.212x
+=== exp4 finished in 33.58 s ===
+
+=== exp5: Redundancy parameter sweeps under targeted channel stress ===
+  [exp5] rs-0                   sub_0.8pct        0/12 overhead=1.204 strands=11
+  [exp5] rs-4                   sub_0.8pct        0/12 overhead=1.247 strands=11
+  [exp5] rs-8                   sub_0.8pct        0/12 overhead=1.290 strands=11
+  [exp5] rs-16                  sub_0.8pct        9/12 overhead=1.376 strands=11
+  [exp5] rs-24                  sub_0.8pct       12/12 overhead=1.462 strands=11
+  [exp5] rs-32                  sub_0.8pct       12/12 overhead=1.548 strands=11
+  [exp5] xor-g2                 dropout_12pct    10/12 overhead=2.011 strands=17
+  [exp5] xor-g3                 dropout_12pct     7/12 overhead=1.771 strands=15
+  [exp5] xor-g4                 dropout_12pct     7/12 overhead=1.650 strands=14
+  [exp5] xor-g6                 dropout_12pct     6/12 overhead=1.530 strands=13
+  [exp5] xor-g8                 dropout_12pct     6/12 overhead=1.530 strands=13
+  [exp5] xor-g12                dropout_12pct     4/12 overhead=1.410 strands=12
+  [exp5] fountain-0.25          dropout_12pct     4/12 overhead=1.650 strands=14
+  [exp5] fountain-0.5           dropout_12pct     6/12 overhead=2.011 strands=17
+  [exp5] fountain-1             dropout_12pct    10/12 overhead=2.611 strands=22
+  [exp5] fountain-2             dropout_12pct    12/12 overhead=3.933 strands=33
+  [exp5] fountain-3             dropout_12pct    12/12 overhead=5.254 strands=44
+  [exp5] hybrid-g3-f1           dropout_12pct    11/12 overhead=3.092 strands=26
+  [exp5] hybrid-g4-f0.5         dropout_12pct    12/12 overhead=2.371 strands=20
+  [exp5] hybrid-g6-f1           dropout_12pct    12/12 overhead=2.852 strands=24
+  [exp5] default-sub_0.8pct     sub_0.8pct        0/12 overhead=1.530 strands=13
+  [exp5] default-dropout_12pct  dropout_12pct     6/12 overhead=1.530 strands=13
+=== exp5 finished in 17.00 s ===
+
+=== exp6: Held-out fixed codecs vs OligoArk's calibrated optimizer plan ===
+  [exp6] optimizer calibration for profile=mild ...
+  [exp6] mild           no_ecc          0/6 strands=8 overhead=1.198
+  [exp6] mild           default_xor     6/6 strands=9 overhead=1.441
+  [exp6] mild           robust_fixed    6/6 strands=30 overhead=3.555
+  [exp6] mild           optimizer_plan  6/6 strands=16 overhead=2.229
+  [exp6] optimizer calibration for profile=moderate ...
+  [exp6] moderate       no_ecc          0/6 strands=8 overhead=1.198
+  [exp6] moderate       default_xor     5/6 strands=9 overhead=1.441
+  [exp6] moderate       robust_fixed    5/6 strands=30 overhead=3.555
+  [exp6] moderate       optimizer_plan  6/6 strands=16 overhead=2.229
+  [exp6] optimizer calibration for profile=dropout_heavy ...
+  [exp6] dropout_heavy  no_ecc          0/6 strands=8 overhead=1.198
+  [exp6] dropout_heavy  default_xor     5/6 strands=9 overhead=1.441
+  [exp6] dropout_heavy  robust_fixed    6/6 strands=30 overhead=3.555
+  [exp6] dropout_heavy  optimizer_plan  6/6 strands=10 overhead=1.602
+=== exp6 finished in 50.68 s ===
+
+=== exp7: GC/homopolymer constraint enforcement and mask-search budget ablation ===
+  [exp7] masks_off          yield=0/5 median_encode=None
+  [exp7] limit_8            yield=0/5 median_encode=None
+  [exp7] limit_16           yield=5/5 median_encode=0.064943
+  [exp7] limit_32           yield=5/5 median_encode=0.115119
+  [exp7] limit_64_default   yield=5/5 median_encode=0.24262
+  [exp7] limit_128          yield=5/5 median_encode=0.482449
+  [exp7] limit_256          yield=5/5 median_encode=0.914726
+=== exp7 finished in 9.51 s ===
+
+Selected experiments finished in 355.326 s.
+Total recorded experiment wall time: 355.228 s.
+Results are in .\results
+Building figures ...
+  [charts] wrote figures\fig1_encode_time.svg
+  [charts] wrote figures\fig1_overhead.svg
+  [charts] wrote figures\fig2_noise_heatmap.svg
+  [charts] wrote figures\fig2_coverage.svg
+  [charts] wrote figures\fig3_reconstruction_recovery.svg
+  [charts] wrote figures\fig3_reconstruction_runtime.svg
+  [charts] wrote figures\fig4_fetch_latency.svg
+  [charts] wrote figures\fig4_random_access.svg
+  [charts] wrote figures\fig5_rs_sweep.svg
+  [charts] wrote figures\fig5_xor_group.svg
+  [charts] wrote figures\fig5_fountain.svg
+  [charts] wrote figures\fig6_optimizer_recovery.svg
+  [charts] wrote figures\fig7_mask_yield.svg
+  [charts] wrote figures\fig7_mask_time.svg
+Built 14 figures.
+Building report and result notes ...
+  [report] PDF: PDF generated with chrome.exe
+  [report] wrote .\docs\report.md
+  [report] wrote .\docs\report.html
+  [report] wrote .\docs\result-notes.md
+Report HTML: .\docs\report.html
+Report PDF:  .\docs\report.pdf
+Result notes: .\docs\result-notes.md
+[files]
+[exp1_encoding_profile]
+[exp2_noise_tolerance]
+[exp3_reconstruction]
+[exp4_fetch_latency]
+[exp5_redundancy_sweep]
+[exp6_codec_optimization]
+[exp7_sequence_quality]
+[figures]
+[docs]
+
+OK: all 1948 verification checks passed
+
+Command 'all' finished in 357.52 s

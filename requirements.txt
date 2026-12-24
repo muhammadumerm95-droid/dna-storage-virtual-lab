@@ -1,0 +1,2 @@
+oligoark==0.6.0
+# Optional: the lab's figures are dependency-free SVG, so no plotting package is required.

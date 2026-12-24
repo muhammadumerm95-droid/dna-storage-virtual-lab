@@ -1,0 +1,36 @@
+label,mask_search_limit,adaptive_masks,seed,payload_bytes,encode_succeeded,encode_seconds,strand_count,encoded_nucleotides,overhead_ratio,mean_gc_fraction,min_gc_fraction,max_gc_fraction,max_homopolymer,constraint_pass_rate,clean_roundtrip_verified,error
+masks_off,,false,201,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+masks_off,,false,202,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+masks_off,,false,203,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+masks_off,,false,204,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+masks_off,,false,205,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+limit_8,8,true,201,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+limit_8,8,true,202,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+limit_8,8,true,203,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+limit_8,8,true,204,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+limit_8,8,true,205,1024,false,,,,,,,,,,,SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints
+limit_16,16,true,201,1024,true,0.060341,13,6268,1.53027,0.496248,0.469512,0.518293,4,1,true,
+limit_16,16,true,202,1024,true,0.111044,13,6268,1.53027,0.505988,0.489837,0.542683,4,1,true,
+limit_16,16,true,203,1024,true,0.071422,13,6268,1.53027,0.498344,0.481707,0.518293,4,1,true,
+limit_16,16,true,204,1024,true,0.057093,13,6268,1.53027,0.504598,0.477642,0.526423,4,1,true,
+limit_16,16,true,205,1024,true,0.064943,13,6268,1.53027,0.502493,0.485772,0.51626,4,1,true,
+limit_32,32,true,201,1024,true,0.113576,13,6268,1.53027,0.497186,0.479675,0.502033,4,1,true,
+limit_32,32,true,202,1024,true,0.124972,13,6268,1.53027,0.503182,0.495935,0.512195,4,1,true,
+limit_32,32,true,203,1024,true,0.115119,13,6268,1.53027,0.499438,0.49187,0.510989,4,1,true,
+limit_32,32,true,204,1024,true,0.124642,13,6268,1.53027,0.499218,0.49187,0.506098,4,1,true,
+limit_32,32,true,205,1024,true,0.114874,13,6268,1.53027,0.500414,0.49187,0.506098,4,1,true,
+limit_64_default,64,true,201,1024,true,0.24262,13,6268,1.53027,0.499375,0.495935,0.502033,4,1,true,
+limit_64_default,64,true,202,1024,true,0.234489,13,6268,1.53027,0.500782,0.49187,0.506098,4,1,true,
+limit_64_default,64,true,203,1024,true,0.25207,13,6268,1.53027,0.499163,0.495935,0.502033,4,1,true,
+limit_64_default,64,true,204,1024,true,0.228231,13,6268,1.53027,0.499687,0.497967,0.502033,4,1,true,
+limit_64_default,64,true,205,1024,true,0.250778,13,6268,1.53027,0.499476,0.495935,0.504065,4,1,true,
+limit_128,128,true,201,1024,true,0.4853,13,6268,1.53027,0.499375,0.495935,0.502033,4,1,true,
+limit_128,128,true,202,1024,true,0.536171,13,6268,1.53027,0.499844,0.497967,0.502033,4,1,true,
+limit_128,128,true,203,1024,true,0.468419,13,6268,1.53027,0.499218,0.495935,0.5,4,1,true,
+limit_128,128,true,204,1024,true,0.482449,13,6268,1.53027,0.499531,0.497967,0.502033,4,1,true,
+limit_128,128,true,205,1024,true,0.468703,13,6268,1.53027,0.499687,0.497967,0.5,4,1,true,
+limit_256,256,true,201,1024,true,0.906988,13,6268,1.53027,0.499687,0.497967,0.5,4,1,true,
+limit_256,256,true,202,1024,true,0.896111,13,6268,1.53027,0.499844,0.497967,0.5,4,1,true,
+limit_256,256,true,203,1024,true,0.915862,13,6268,1.53027,0.499844,0.497967,0.5,4,1,true,
+limit_256,256,true,204,1024,true,0.949553,13,6268,1.53027,0.499687,0.497967,0.5,4,1,true,
+limit_256,256,true,205,1024,true,0.914726,13,6268,1.53027,0.5,0.5,0.5,4,1,true,

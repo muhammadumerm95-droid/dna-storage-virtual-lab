@@ -1,0 +1,97 @@
+{
+  "store": {
+    "object_id": "demo-object",
+    "payload_bytes": 1024,
+    "encode_seconds": 0.2051865,
+    "pool_write_seconds": 0.0025329,
+    "store_seconds": 0.2077194,
+    "strand_count": 16,
+    "data_strands": 11,
+    "parity_strands": 2,
+    "fountain_strands": 3,
+    "encoded_nucleotides": 7744,
+    "overhead_ratio": 1.890625,
+    "logical_bits_per_nucleotide": 1.057851,
+    "mean_gc_fraction": 0.499873,
+    "min_gc_fraction": 0.497967,
+    "max_gc_fraction": 0.504065,
+    "max_homopolymer": 4,
+    "constraint_pass_rate": 1.0,
+    "redundancy_scheme": "hybrid",
+    "payload_sha256": "e04a273fc45910a0d81312e9c971fd2270ec4dbbd7d1ddd4e7770abd5fa7597a",
+    "verified": true
+  },
+  "demo_fetches": [
+    [
+      "clean",
+      16,
+      "2.73",
+      "6.66",
+      "9.38",
+      "yes",
+      ""
+    ],
+    [
+      "dropout 10%",
+      12,
+      "2.10",
+      "3.20",
+      "5.30",
+      "no",
+      "Archive is not recoverable; missing data strand(s): [0]"
+    ],
+    [
+      "substitution 0.5%",
+      16,
+      "2.76",
+      "87.96",
+      "90.72",
+      "no",
+      "Archive is not recoverable; missing data strand(s): [6]"
+    ],
+    [
+      "dropout 10% + substitution 0.5%",
+      14,
+      "2.38",
+      "64.10",
+      "66.48",
+      "yes",
+      ""
+    ],
+    [
+      "dropout 10% + substitution 0.5%, copies=2",
+      26,
+      "4.40",
+      "31.56",
+      "35.96",
+      "yes",
+      ""
+    ]
+  ],
+  "object_summary": {
+    "object_id": "demo-object",
+    "payload_bytes": 1024,
+    "payload_sha256": "e04a273fc45910a0d81312e9c971fd2270ec4dbbd7d1ddd4e7770abd5fa7597a",
+    "redundancy_scheme": "hybrid",
+    "strand_count": 16,
+    "encoded_nucleotides": 7744,
+    "overhead_ratio": 1.8906,
+    "encode_seconds": 0.20518649998120964,
+    "write_seconds": 0.0025329000200144947,
+    "stored_at": "2026-12-24T08:21:21",
+    "stats": {
+      "strand_count": 16,
+      "data_strands": 11,
+      "parity_strands": 2,
+      "fountain_strands": 3,
+      "redundancy_scheme": "hybrid",
+      "encoded_nucleotides": 7744,
+      "logical_bits_per_nucleotide": 1.057851,
+      "mean_gc_fraction": 0.499873,
+      "min_gc_fraction": 0.497967,
+      "max_gc_fraction": 0.504065,
+      "max_homopolymer": 4,
+      "constraint_pass_rate": 1.0
+    }
+  }
+}

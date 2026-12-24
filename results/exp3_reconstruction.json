@@ -1,0 +1,189 @@
+{
+  "experiment": "exp3_reconstruction",
+  "description": "Direct decoding vs graph-based consensus (auto, medoid, alignment, trace) on identical read sets for controlled substitution, controlled indel, and channel-simulated indel cases.",
+  "archive_config": {
+    "chunk_size": 48,
+    "rs_nsym": 0,
+    "parity_group_size": 8,
+    "redundancy_scheme": "none",
+    "adaptive_masks": true,
+    "mask_search_limit": 128
+  },
+  "threshold": 0.9,
+  "modes": [
+    "direct",
+    "auto",
+    "medoid",
+    "alignment",
+    "trace"
+  ],
+  "summary": [
+    {
+      "case": "controlled_substitution",
+      "mode": "direct",
+      "replicates": 2,
+      "recovered_count": 0,
+      "recovery_rate": 0.0,
+      "mean_runtime_seconds": 0.031622,
+      "median_runtime_seconds": 0.032965,
+      "mean_consensus_reads": 0.0,
+      "mean_edges": 0.0
+    },
+    {
+      "case": "controlled_substitution",
+      "mode": "auto",
+      "replicates": 2,
+      "recovered_count": 2,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 1.098309,
+      "median_runtime_seconds": 1.194331,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 15.0
+    },
+    {
+      "case": "controlled_substitution",
+      "mode": "medoid",
+      "replicates": 2,
+      "recovered_count": 2,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 0.855845,
+      "median_runtime_seconds": 0.946978,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 15.0
+    },
+    {
+      "case": "controlled_substitution",
+      "mode": "alignment",
+      "replicates": 2,
+      "recovered_count": 2,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 1.050548,
+      "median_runtime_seconds": 1.135087,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 15.0
+    },
+    {
+      "case": "controlled_substitution",
+      "mode": "trace",
+      "replicates": 2,
+      "recovered_count": 2,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 2.64093,
+      "median_runtime_seconds": 2.925051,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 15.0
+    },
+    {
+      "case": "controlled_indel",
+      "mode": "direct",
+      "replicates": 2,
+      "recovered_count": 0,
+      "recovery_rate": 0.0,
+      "mean_runtime_seconds": 0.045678,
+      "median_runtime_seconds": 0.046375,
+      "mean_consensus_reads": 0.0,
+      "mean_edges": 0.0
+    },
+    {
+      "case": "controlled_indel",
+      "mode": "auto",
+      "replicates": 2,
+      "recovered_count": 2,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 1.804539,
+      "median_runtime_seconds": 1.909872,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 28.0
+    },
+    {
+      "case": "controlled_indel",
+      "mode": "medoid",
+      "replicates": 2,
+      "recovered_count": 0,
+      "recovery_rate": 0.0,
+      "mean_runtime_seconds": 1.538752,
+      "median_runtime_seconds": 1.689569,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 28.0
+    },
+    {
+      "case": "controlled_indel",
+      "mode": "alignment",
+      "replicates": 2,
+      "recovered_count": 2,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 1.838965,
+      "median_runtime_seconds": 2.044167,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 28.0
+    },
+    {
+      "case": "controlled_indel",
+      "mode": "trace",
+      "replicates": 2,
+      "recovered_count": 2,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 4.382801,
+      "median_runtime_seconds": 4.772172,
+      "mean_consensus_reads": 2.0,
+      "mean_edges": 28.0
+    },
+    {
+      "case": "channel_indel",
+      "mode": "direct",
+      "replicates": 1,
+      "recovered_count": 0,
+      "recovery_rate": 0.0,
+      "mean_runtime_seconds": 0.005567,
+      "median_runtime_seconds": 0.005567,
+      "mean_consensus_reads": 0.0,
+      "mean_edges": 0.0
+    },
+    {
+      "case": "channel_indel",
+      "mode": "auto",
+      "replicates": 1,
+      "recovered_count": 1,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 1.344937,
+      "median_runtime_seconds": 1.344937,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 15.0
+    },
+    {
+      "case": "channel_indel",
+      "mode": "medoid",
+      "replicates": 1,
+      "recovered_count": 0,
+      "recovery_rate": 0.0,
+      "mean_runtime_seconds": 0.966683,
+      "median_runtime_seconds": 0.966683,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 15.0
+    },
+    {
+      "case": "channel_indel",
+      "mode": "alignment",
+      "replicates": 1,
+      "recovered_count": 1,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 1.199449,
+      "median_runtime_seconds": 1.199449,
+      "mean_consensus_reads": 1.0,
+      "mean_edges": 15.0
+    },
+    {
+      "case": "channel_indel",
+      "mode": "trace",
+      "replicates": 1,
+      "recovered_count": 1,
+      "recovery_rate": 1.0,
+      "mean_runtime_seconds": 3.294216,
+      "median_runtime_seconds": 3.294216,
+      "mean_consensus_reads": 2.0,
+      "mean_edges": 15.0
+    }
+  ],
+  "rows_file": "exp3_reconstruction_rows.csv",
+  "wall_seconds": 37.679
+}

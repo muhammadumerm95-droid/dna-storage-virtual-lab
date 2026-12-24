@@ -1,0 +1,7 @@
+{
+  "report_md": "docs/report.md",
+  "result_notes_md": "docs/result-notes.md",
+  "report_html": "docs/report.html",
+  "pdf": "docs/report.pdf",
+  "pdf_message": "PDF generated with chrome.exe"
+}

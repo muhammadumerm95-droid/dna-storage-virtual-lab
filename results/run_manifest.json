@@ -1,0 +1,99 @@
+{
+  "suite_last_invoked": "2026-12-25T04:04:37+0500",
+  "environment": {
+    "measured_at": "2026-12-25T04:04:37+0500",
+    "python": "3.13.18",
+    "python_executable": "C:\\Program Files\\LibreOffice\\program\\python-core-3.13.18",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "cpu_count": 8,
+    "oligoark_version": "0.6.0",
+    "dnalab_note": "All timings are pure-Python wall-clock measurements (time.perf_counter) of this software process; no physical DNA synthesis or sequencing is involved."
+  },
+  "runs": [
+    {
+      "experiment": "exp1",
+      "module": "exp1_encoding_profile",
+      "description": "Encoding cost, overhead, and sequence quality by payload size and redundancy scheme",
+      "started": "2026-12-25T04:04:37+0500",
+      "finished": "2026-12-25T04:06:26+0500",
+      "wall_seconds": 108.544,
+      "result_file": "results/exp1_encoding_profile.json",
+      "reported_wall_seconds": 108.534
+    },
+    {
+      "experiment": "exp2",
+      "module": "exp2_noise_tolerance",
+      "description": "Noise-tolerance matrix of redundancy schemes and read-coverage sub-study",
+      "started": "2026-12-25T04:06:26+0500",
+      "finished": "2026-12-25T04:08:04+0500",
+      "wall_seconds": 98.222,
+      "result_file": "results/exp2_noise_tolerance.json",
+      "reported_wall_seconds": 98.199
+    },
+    {
+      "experiment": "exp3",
+      "module": "exp3_reconstruction",
+      "description": "Direct decoding vs consensus reconstruction on substitution/indel reads",
+      "started": "2026-12-25T04:08:04+0500",
+      "finished": "2026-12-25T04:08:42+0500",
+      "wall_seconds": 37.687,
+      "result_file": "results/exp3_reconstruction.json",
+      "reported_wall_seconds": 37.679
+    },
+    {
+      "experiment": "exp4",
+      "module": "exp4_fetch_latency",
+      "description": "Fetch latency scaling and random access vs full-pool scan",
+      "started": "2026-12-25T04:08:42+0500",
+      "finished": "2026-12-25T04:09:15+0500",
+      "wall_seconds": 33.585,
+      "result_file": "results/exp4_fetch_latency.json",
+      "reported_wall_seconds": 33.571
+    },
+    {
+      "experiment": "exp5",
+      "module": "exp5_redundancy_sweep",
+      "description": "Redundancy parameter sweeps under targeted channel stress",
+      "started": "2026-12-25T04:09:15+0500",
+      "finished": "2026-12-25T04:09:32+0500",
+      "wall_seconds": 17.001,
+      "result_file": "results/exp5_redundancy_sweep.json",
+      "reported_wall_seconds": 16.987
+    },
+    {
+      "experiment": "exp6",
+      "module": "exp6_codec_optimization",
+      "description": "Held-out fixed codecs vs OligoArk's calibrated optimizer plan",
+      "started": "2026-12-25T04:09:32+0500",
+      "finished": "2026-12-25T04:10:23+0500",
+      "wall_seconds": 50.676,
+      "result_file": "results/exp6_codec_optimization.json",
+      "reported_wall_seconds": 50.659
+    },
+    {
+      "experiment": "exp7",
+      "module": "exp7_sequence_quality",
+      "description": "GC/homopolymer constraint enforcement and mask-search budget ablation",
+      "started": "2026-12-25T04:10:23+0500",
+      "finished": "2026-12-25T04:10:32+0500",
+      "wall_seconds": 9.513,
+      "result_file": "results/exp7_sequence_quality.json",
+      "reported_wall_seconds": 9.507
+    }
+  ],
+  "last_updated": "2026-12-25T04:10:32+0500",
+  "total_experiment_wall_seconds": 355.228,
+  "suite_finished_last_invocation": "2026-12-25T04:10:32+0500",
+  "last_invocation_wall_seconds": 355.326,
+  "environment_at_end": {
+    "measured_at": "2026-12-25T04:10:32+0500",
+    "python": "3.13.18",
+    "python_executable": "C:\\Program Files\\LibreOffice\\program\\python-core-3.13.18",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "cpu_count": 8,
+    "oligoark_version": "0.6.0",
+    "dnalab_note": "All timings are pure-Python wall-clock measurements (time.perf_counter) of this software process; no physical DNA synthesis or sequencing is involved."
+  }
+}

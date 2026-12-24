@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="620" viewBox="0 0 1020 620" role="img" aria-label="Held-out recovery: calibrated optimizer plan vs fixed codecs">
+<rect x="0" y="0" width="1020" height="620" fill="#ffffff"/>
+<text x="510.0" y="32" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#0f172a">Held-out recovery: calibrated optimizer plan vs fixed codecs</text>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#334155"><rect x="80.0" y="49.0" width="12" height="12" rx="2" fill="#0f766e"/><text x="98.0" y="59.0">No ECC</text><rect x="177.2" y="49.0" width="12" height="12" rx="2" fill="#d97706"/><text x="195.2" y="59.0">Default XOR</text><rect x="310.4" y="49.0" width="12" height="12" rx="2" fill="#2563eb"/><text x="328.4" y="59.0">Robust fixed hybrid</text><rect x="501.2" y="49.0" width="12" height="12" rx="2" fill="#dc2626"/><text x="519.2" y="59.0">Optimizer plan</text></g>
+<line x1="80" y1="486.0" x2="992" y2="486.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="490.0" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">0</text>
+<line x1="80" y1="398.9" x2="992" y2="398.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="402.9" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">25</text>
+<line x1="80" y1="311.9" x2="992" y2="311.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="315.9" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">50</text>
+<line x1="80" y1="224.8" x2="992" y2="224.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="228.8" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">75</text>
+<line x1="80" y1="137.8" x2="992" y2="137.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="141.8" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#475569">100</text>
+<line x1="80" y1="96" x2="80" y2="486" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="80" y1="486" x2="992" y2="486" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="22" y="291.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#334155" transform="rotate(-90 22 291.0)">Held-out recovery (%)</text>
+<rect x="111.1" y="486.0" width="54.8" height="0.0" rx="2" fill="#0f766e"/>
+<text x="138.5" y="481.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">0%</text>
+<rect x="173.4" y="137.8" width="54.8" height="348.2" rx="2" fill="#d97706"/>
+<text x="200.8" y="132.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">100%</text>
+<rect x="235.7" y="137.8" width="54.8" height="348.2" rx="2" fill="#2563eb"/>
+<text x="263.2" y="132.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">100%</text>
+<rect x="298.1" y="137.8" width="54.8" height="348.2" rx="2" fill="#dc2626"/>
+<text x="325.5" y="132.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">100%</text>
+<text x="232.0" y="508" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">Mild (0.2% sub / 2% drop)</text>
+<rect x="415.1" y="486.0" width="54.8" height="0.0" rx="2" fill="#0f766e"/>
+<text x="442.5" y="481.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">0%</text>
+<rect x="477.4" y="195.8" width="54.8" height="290.2" rx="2" fill="#d97706"/>
+<text x="504.8" y="190.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">83%</text>
+<rect x="539.7" y="195.8" width="54.8" height="290.2" rx="2" fill="#2563eb"/>
+<text x="567.2" y="190.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">83%</text>
+<rect x="602.1" y="137.8" width="54.8" height="348.2" rx="2" fill="#dc2626"/>
+<text x="629.5" y="132.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">100%</text>
+<text x="536.0" y="508" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">Moderate (0.2% sub / 4% drop)</text>
+<rect x="719.1" y="486.0" width="54.8" height="0.0" rx="2" fill="#0f766e"/>
+<text x="746.5" y="481.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">0%</text>
+<rect x="781.4" y="195.8" width="54.8" height="290.2" rx="2" fill="#d97706"/>
+<text x="808.8" y="190.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">83%</text>
+<rect x="843.7" y="137.8" width="54.8" height="348.2" rx="2" fill="#2563eb"/>
+<text x="871.2" y="132.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">100%</text>
+<rect x="906.1" y="137.8" width="54.8" height="348.2" rx="2" fill="#dc2626"/>
+<text x="933.5" y="132.8" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#334155">100%</text>
+<text x="840.0" y="508" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#334155">Dropout-heavy (0.1% sub / 6% drop)</text>
+<text x="80" y="598" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">768 B payload; 3 calibration seeds (9101-9103) and 6 disjoint evaluation seeds (2026-2031) per profile; direct or graph decoding as selected by the plan.</text>
+<text x="80" y="612" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#64748b">Overhead: no ECC 1.20, default 1.44, optimizer 2.23 (mild/moderate) and 1.60 (dropout-heavy), robust fixed 3.55.</text>
+</svg>

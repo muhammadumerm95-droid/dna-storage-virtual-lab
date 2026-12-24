@@ -1,0 +1,29 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local virtual environments and vendored dependencies
+.venv/
+venv/
+.pydeps/
+
+# Local data exports and scratch files
+data/demo_out/
+data/exports/
+*.tmp
+~$*
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

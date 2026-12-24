@@ -1,0 +1,26 @@
+case,replicate,noise_type,payload_bytes,strand_length,strands,read_count,read_length_min,read_length_max,threshold,direct_input_mode,mode,recovered,verified_sha256,consensus_count,edge_count,node_count,component_count,cluster_count,reconstruction_strategy,graph_reconstruction_used,runtime_seconds,reconstruction_runtime_seconds,failure
+controlled_substitution,1,substitution,45,256,1,6,256,256,0.9,raw reads,direct,false,false,0,0,0,0,0,direct (recover_bytes),false,0.032965,0,Archive is not recoverable; missing data strand(s): [0]
+controlled_substitution,1,substitution,45,256,1,6,256,256,0.9,raw reads,medoid,true,true,1,15,6,1,1,graph+medoid,true,0.946978,0.903596,
+controlled_substitution,1,substitution,45,256,1,6,256,256,0.9,raw reads,alignment,true,true,1,15,6,1,1,graph+alignment,true,1.13509,1.10184,
+controlled_substitution,1,substitution,45,256,1,6,256,256,0.9,raw reads,trace,true,true,1,15,6,3,1,graph+trace,true,2.92505,2.892,
+controlled_substitution,1,substitution,45,256,1,6,256,256,0.9,raw reads,auto,true,true,1,15,6,1,1,GraphConsensusReconstructor,true,1.19433,1.12852,
+controlled_substitution,2,substitution,39,232,1,6,232,232,0.9,raw reads,direct,false,false,0,0,0,0,0,direct (recover_bytes),false,0.030279,0,Archive is not recoverable; missing data strand(s): [0]
+controlled_substitution,2,substitution,39,232,1,6,232,232,0.9,raw reads,medoid,true,true,1,15,6,1,1,graph+medoid,true,0.764711,0.735107,
+controlled_substitution,2,substitution,39,232,1,6,232,232,0.9,raw reads,alignment,true,true,1,15,6,1,1,graph+alignment,true,0.966009,0.919941,
+controlled_substitution,2,substitution,39,232,1,6,232,232,0.9,raw reads,trace,true,true,1,15,6,3,1,graph+trace,true,2.35681,2.32766,
+controlled_substitution,2,substitution,39,232,1,6,232,232,0.9,raw reads,auto,true,true,1,15,6,1,1,GraphConsensusReconstructor,true,1.00229,0.941522,
+controlled_indel,1,insertion+deletion,45,256,1,8,256,256,0.9,raw reads,direct,false,false,0,0,0,0,0,direct (recover_bytes),false,0.044982,0,Archive is not recoverable; missing data strand(s): [0]
+controlled_indel,1,insertion+deletion,45,256,1,8,256,256,0.9,raw reads,medoid,false,false,1,28,8,1,1,graph+medoid,true,1.68957,1.63624,Archive is not recoverable; missing data strand(s): [0]
+controlled_indel,1,insertion+deletion,45,256,1,8,256,256,0.9,raw reads,alignment,true,true,1,28,8,1,1,graph+alignment,true,2.04417,2.00015,
+controlled_indel,1,insertion+deletion,45,256,1,8,256,256,0.9,raw reads,trace,true,true,2,28,8,3,1,graph+trace,true,4.77217,4.72208,
+controlled_indel,1,insertion+deletion,45,256,1,8,256,256,0.9,raw reads,auto,true,true,1,28,8,1,1,GraphConsensusReconstructor,true,1.90987,1.81926,
+controlled_indel,2,insertion+deletion,40,236,1,8,236,236,0.9,raw reads,direct,false,false,0,0,0,0,0,direct (recover_bytes),false,0.046375,0,Archive is not recoverable; missing data strand(s): [0]
+controlled_indel,2,insertion+deletion,40,236,1,8,236,236,0.9,raw reads,medoid,false,false,1,28,8,1,1,graph+medoid,true,1.38793,1.34232,Archive is not recoverable; missing data strand(s): [0]
+controlled_indel,2,insertion+deletion,40,236,1,8,236,236,0.9,raw reads,alignment,true,true,1,28,8,1,1,graph+alignment,true,1.63376,1.58617,
+controlled_indel,2,insertion+deletion,40,236,1,8,236,236,0.9,raw reads,trace,true,true,2,28,8,3,1,graph+trace,true,3.99343,3.95005,
+controlled_indel,2,insertion+deletion,40,236,1,8,236,236,0.9,raw reads,auto,true,true,1,28,8,1,1,GraphConsensusReconstructor,true,1.69921,1.60473,
+channel_indel,1,"simulated: sub=0.05%, ins=0.15%, del=0.15%, copies=6",48,268,1,6,266,270,0.9,channel-simulated reads,direct,false,false,0,0,0,0,0,direct (recover_bytes),false,0.005567,0,Archive is not recoverable; missing data strand(s): [0]
+channel_indel,1,"simulated: sub=0.05%, ins=0.15%, del=0.15%, copies=6",48,268,1,6,266,270,0.9,channel-simulated reads,medoid,false,false,1,15,6,1,1,graph+medoid,true,0.966683,0.960878,Archive is not recoverable; missing data strand(s): [0]
+channel_indel,1,"simulated: sub=0.05%, ins=0.15%, del=0.15%, copies=6",48,268,1,6,266,270,0.9,channel-simulated reads,alignment,true,true,1,15,6,1,1,graph+alignment,true,1.19945,1.19,
+channel_indel,1,"simulated: sub=0.05%, ins=0.15%, del=0.15%, copies=6",48,268,1,6,266,270,0.9,channel-simulated reads,trace,true,true,2,15,6,3,1,graph+trace,true,3.29422,3.2883,
+channel_indel,1,"simulated: sub=0.05%, ins=0.15%, del=0.15%, copies=6",48,268,1,6,266,270,0.9,channel-simulated reads,auto,true,true,1,15,6,1,1,GraphConsensusReconstructor,true,1.34494,1.32846,

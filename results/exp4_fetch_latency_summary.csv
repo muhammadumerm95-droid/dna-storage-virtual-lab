@@ -1,0 +1,6 @@
+size_bytes,strands,encoded_nucleotides,overhead_ratio,repeats,total_seconds_median,total_seconds_mean,total_seconds_stdev,lookup_seconds_median,read_simulation_seconds_median,decode_seconds_median,decode_seconds_mean,decode_fraction_of_total,throughput_kib_per_s_median,decode_throughput_kib_per_s_median,all_recovered_verified
+256,4,1840,1.79688,5,0.002561,0.002565,7.7e-05,1e-06,0.000997,0.001551,0.001563,0.6056,97.61,161.19,true
+1024,13,6268,1.53027,5,0.007371,0.007356,0.000145,1e-06,0.00297,0.0044,0.004403,0.5969,135.67,227.29,true
+4096,49,23980,1.46362,5,0.028656,0.033388,0.009762,2e-06,0.012029,0.016626,0.019273,0.5802,139.59,240.59,true
+16384,193,94828,1.44696,3,0.112303,0.112006,0.003276,3e-06,0.045416,0.06635,0.066733,0.5908,142.47,241.15,true
+65536,769,378220,1.4428,2,0.503837,0.503837,0.011067,7e-06,0.195512,0.308318,0.308318,0.6119,127.06,207.6,true

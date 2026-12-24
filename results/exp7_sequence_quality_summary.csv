@@ -1,0 +1,8 @@
+label,mask_search_limit,adaptive_masks,attempts,successes,encode_yield,median_encode_seconds_on_success,mean_encode_seconds_on_success,mean_gc_fraction,min_gc_fraction,max_gc_fraction,max_homopolymer,min_constraint_pass_rate,all_successful_clean_roundtrips_verified,errors
+masks_off,,false,5,0,0,,,,,,,,,"[""SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints""]"
+limit_8,8,true,5,0,0,,,,,,,,,"[""SequenceConstraintError: No deterministic mask candidate satisfied configured GC/homopolymer constraints""]"
+limit_16,16,true,5,5,1,0.064943,0.072969,0.501534,0.469512,0.542683,4,1,true,[]
+limit_32,32,true,5,5,1,0.115119,0.118637,0.499888,0.479675,0.512195,4,1,true,[]
+limit_64_default,64,true,5,5,1,0.24262,0.241638,0.499697,0.49187,0.506098,4,1,true,[]
+limit_128,128,true,5,5,1,0.482449,0.488208,0.499531,0.495935,0.502033,4,1,true,[]
+limit_256,256,true,5,5,1,0.914726,0.916648,0.499812,0.497967,0.5,4,1,true,[]
