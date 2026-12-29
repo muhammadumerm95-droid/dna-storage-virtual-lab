@@ -90,6 +90,7 @@ vendored `.pydeps/` copy in the author's workspace is not committed).
 | Integrity checker | [`experiments/verify_results.py`](experiments/verify_results.py) (`python run_lab.py verify`) |
 | User guide | [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md) |
 | Plain-language reading guide and full walkthrough | [`docs/READING_GUIDE.md`](docs/READING_GUIDE.md) |
+| Presentation deck, PDF, speaker notes and professor outreach pack | [`docs/presentation/`](docs/presentation/) |
 | MSc supervision and publication packet | [`docs/MASTERS_SUPERVISION_PACKET.md`](docs/MASTERS_SUPERVISION_PACKET.md) |
 | Licence and citation | [`LICENSE`](LICENSE), [`CITATION.cff`](CITATION.cff) |
 
@@ -229,6 +230,15 @@ research-on-DNA/
 - [`docs/MASTERS_SUPERVISION_PACKET.md`](docs/MASTERS_SUPERVISION_PACKET.md) -
   how to publish this pilot, approach an MSc supervisor and decide whether to
   develop it into a master's project.
+- [`docs/presentation/`](docs/presentation/) - 22-slide presentation
+  (`DNA_Storage_Virtual_Lab_slides.pptx` / `.pdf`), a full spoken script in
+  [`speaker_notes.md`](docs/presentation/speaker_notes.md), an honest topic
+  assessment and professor-outreach playbook in
+  [`OUTREACH_AND_TOPIC_ASSESSMENT.md`](docs/presentation/OUTREACH_AND_TOPIC_ASSESSMENT.md),
+  and a one-page brief in
+  [`one_page_brief.pdf`](docs/presentation/one_page_brief.pdf) (also
+  [`one_page_brief.html`](docs/presentation/one_page_brief.html) and
+  [`one_page_brief.md`](docs/presentation/one_page_brief.md)).
 
 ## Licence and attribution
 

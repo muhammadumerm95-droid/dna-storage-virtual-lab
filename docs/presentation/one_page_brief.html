@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DNA Storage Virtual Lab — one-page brief</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #0f172a; font-size: 8.25pt; line-height: 1.21; }
+  .page { width: 210mm; height: 297mm; padding: 7mm 10mm 5.5mm 10mm; overflow: hidden; display: flex; flex-direction: column; }
+  .top { background: #0b1f3a; color: #ffffff; border-radius: 3mm; padding: 3.6mm 6mm 3.4mm 6mm; position: relative; overflow: hidden; }
+  .top .acgt { position: absolute; right: 5mm; top: 0.5mm; font-weight: 800; font-size: 21pt; color: #1e3a5f; letter-spacing: 1.5mm; }
+  .kicker { font-size: 7.4pt; font-weight: 700; letter-spacing: 0.9pt; color: #7dd3fc; text-transform: uppercase; }
+  h1 { margin: 0.9mm 0 0 0; font-size: 19.5pt; line-height: 1.02; letter-spacing: -0.2pt; }
+  .sub { margin-top: 1.1mm; font-size: 8.9pt; color: #cbd5e1; max-width: 160mm; }
+  .meta { margin-top: 1.4mm; font-size: 7.3pt; color: #94a3b8; }
+  .meta b { color: #e2e8f0; }
+  .pill { display: inline-block; background: #115e59; color: #ffffff; font-size: 7.0pt; font-weight: 700; letter-spacing: 0.5pt; border-radius: 6mm; padding: 0.55mm 2.8mm; margin-bottom: 1.2mm; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.2mm 4.5mm; margin-top: 2.6mm; flex: 1; }
+  .col { display: flex; flex-direction: column; gap: 2.4mm; min-width: 0; }
+  .card { border: 0.35mm solid #cbd5e1; border-radius: 2.2mm; padding: 2.3mm 2.8mm 2.2mm 2.8mm; background: #ffffff; }
+  .card.tint { background: #f8fafc; }
+  .card.navy { background: #0b1f3a; color: #e2e8f0; border-color: #0b1f3a; }
+  .card.navy h2 { color: #7dd3fc; border: none; }
+  .card.navy b { color: #ffffff; }
+  .card.navy .green { color: #6ee7b7; }
+  h2 { margin: 0 0 1.2mm 0; font-size: 9.1pt; line-height: 1.12; color: #0b1f3a; padding-bottom: 0.7mm; border-bottom: 0.35mm solid #e2e8f0; }
+  p { margin: 0 0 1.05mm 0; }
+  p:last-child, ul:last-child { margin-bottom: 0; }
+  b { color: #0b1f3a; }
+  .tag { display: inline-block; font-weight: 700; font-size: 7.0pt; color: #0f766e; background: #ccfbf1; border-radius: 1.2mm; padding: 0.2mm 1.3mm; margin-right: 0.8mm; }
+  .tag.amber { color: #b45309; background: #fef3c7; }
+  .tag.blue { color: #1d4ed8; background: #dbeafe; }
+  .tag.green { color: #15803d; background: #dcfce7; }
+  table { width: 100%; border-collapse: collapse; font-size: 7.35pt; line-height: 1.17; }
+  th { background: #0b1f3a; color: #ffffff; text-align: left; padding: 0.95mm 1.2mm; font-size: 7.0pt; letter-spacing: 0.2pt; }
+  td { padding: 0.8mm 1.2mm; border-bottom: 0.25mm solid #e2e8f0; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.id { font-weight: 700; color: #0f766e; width: 6.5mm; white-space: nowrap; }
+  ul { margin: 0; padding-left: 3.8mm; }
+  li { margin-bottom: 0.65mm; }
+  li:last-child { margin-bottom: 0; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3mm; margin-top: 1.1mm; }
+  .fact { background: #f1f5f9; border-radius: 1.4mm; padding: 1.1mm 1.5mm; font-size: 7.15pt; line-height: 1.18; }
+  .fact b { display: block; font-size: 8.2pt; }
+  .foot { margin-top: 2mm; border-top: 0.35mm solid #cbd5e1; padding-top: 1.5mm; display: flex; justify-content: space-between; gap: 5mm; font-size: 7.1pt; color: #475569; }
+  .foot .ask { color: #0b1f3a; }
+  .foot b { color: #0f766e; }
+  .url { word-break: break-all; color: #115e59; font-weight: 600; }
+  .small { font-size: 7.6pt; color: #475569; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top">
+    <div class="acgt">ACGT</div>
+    <div class="pill">IN-SILICO PILOT · v1.0.0 · DECEMBER 2026</div>
+    <h1>DNA Storage Virtual Lab</h1>
+    <div class="sub">A reproducible in-silico testbed for DNA data storage — encoding, random access, noisy sequencing and verified decoding — built on OligoArk 0.6.0</div>
+    <div class="meta"><b>muhammadumerm95-droid</b> &nbsp;·&nbsp; github.com/muhammadumerm95-droid/dna-storage-virtual-lab &nbsp;·&nbsp; release v1.0.0</div>
+  </div>
+
+  <div class="grid">
+    <div class="col">
+      <div class="card tint">
+        <h2>What it is</h2>
+        <p>A pure-software virtual laboratory. It encodes bytes into sequence-constrained DNA strands, stores archives in an indexed oligo pool, simulates a noisy sequencing channel, fetches <b>one chosen object</b>, and decodes it with direct or graph-consensus methods. A recovery is counted <b>only</b> when the decoded bytes equal the original payload and their <b>SHA-256</b> digest matches.</p>
+        <p><span class="tag amber">Engine</span> OligoArk 0.6.0 (MIT): framing, Reed–Solomon, adaptive masks, XOR/fountain/hybrid redundancy, channel simulator, consensus reconstructors, codec optimizer.</p>
+        <p><span class="tag green">This project</span> Indexed virtual pool, targeted fetch path, strict SHA-256 gate, timing/statistics, seven experiments, 14 figures, report, CLI, 1,948-check verifier, 8 unit tests, CI workflow, public release.</p>
+        <div class="facts">
+          <div class="fact"><b>7 experiments</b>E1–E7, fixed seeds, raw JSON/CSV</div>
+          <div class="fact"><b>1,948 checks</b>verifier + 8 tests + green CI</div>
+          <div class="fact"><b>14 figures</b>dependency-free SVG charts</div>
+          <div class="fact"><b>Public &amp; citable</b>MIT licence; v1.0.0 release with report PDF</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Honest scope and limitations</h2>
+        <ul>
+          <li><b>No wet-lab work:</b> no DNA synthesis, storage, PCR or sequencing. Every result is a simulated software measurement.</li>
+          <li><b>Small samples:</b> 12 seeds/cell (E2, E5), 6 held-out seeds (E6), 5 payloads (E7), 2 replicates + 1 simulated set (E3). Wilson intervals are wide; small gaps are not statistically settled.</li>
+          <li><b>Simple channel:</b> independent per-base substitutions/indels plus whole-strand dropout; no PCR bias, burst errors or length-dependent loss.</li>
+          <li><b>Software retrieval:</b> the 11.2x random-access speed-up is a Python dictionary lookup, not primer hybridisation.</li>
+          <li><b>Single implementation and machine:</b> pure-Python, single-threaded wall-clock timings; no new codec or theorem; not yet a finished MSc thesis or peer-reviewed paper.</li>
+        </ul>
+      </div>
+
+      <div class="card navy">
+        <h2>Why this is a good MSc seed</h2>
+        <p><b>Strengths:</b> complete end-to-end workflow; strict, auditable endpoint; reproducible release; clear mechanism-level hypotheses; low-cost software path; visible extension hooks.</p>
+        <p><b>Verdict:</b> a strong pilot to bring to a supervisor — not a finished thesis by itself. Best fit: coding theory / communications, bioinformatics / synthetic biology, or computer systems / data storage.</p>
+        <p class="green"><b>With 6–12 months and one sharpened contribution:</b> strong MSc thesis; possible benchmark or tool paper.</p>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card">
+        <h2>What was measured (all in-silico)</h2>
+        <table>
+          <tr><th>ID</th><th>Question</th><th>Headline result</th></tr>
+          <tr><td class="id">E1</td><td>Encode scaling, overhead, quality</td><td>64 KiB: 13.62 s (none, 1.281x) → 18.42 s (hybrid, 1.764x); all 20 size–scheme cells met constraints and recovered cleanly</td></tr>
+          <tr><td class="id">E2</td><td>Noise tolerance and read coverage</td><td>1.0% substitution: 0/12 for all schemes (rs=8). 15% dropout: XOR and hybrid 4/12, none/fountain 0/12. Eight read copies did not rescue dropout</td></tr>
+          <tr><td class="id">E3</td><td>Direct vs consensus decoding</td><td>Direct 0/5; medoid 2/5; auto/alignment/trace 5/5 — consensus works at hundreds–thousands of ms</td></tr>
+          <tr><td class="id">E4</td><td>Fetch latency and random access</td><td>2.56 ms (256 B) → 503.84 ms (64 KiB); targeted 30.5 ms vs 341.8 ms full scan = 11.2x (software index only)</td></tr>
+          <tr><td class="id">E5</td><td>Redundancy parameter sweeps</td><td>0.8% sub: rs=24 → 12/12 at 1.462x. 12% dropout: hybrid g4+f0.5 → 12/12 at 2.371x; fountain 2.0 → 12/12 at 3.933x</td></tr>
+          <tr><td class="id">E6</td><td>Held-out codec optimizer</td><td>Mild: default XOR 6/6 at 1.44x vs optimizer 6/6 at 2.23x. Moderate: optimizer 6/6 vs default 5/6. Dropout-heavy: optimizer 6/6 at 1.60x</td></tr>
+          <tr><td class="id">E7</td><td>Mask-search budget</td><td>Masks off or limit 8: 0/5; limits 16–256: 5/5. Median encode 0.065 s (limit 16) → 0.915 s (limit 256)</td></tr>
+        </table>
+      </div>
+
+      <div class="card tint">
+        <h2>Three realistic directions for DNA</h2>
+        <p><span class="tag green">A · SOFTWARE-ONLY · RECOMMENDED FIRST</span> <b>Benchmark &amp; selection rule.</b> Pre-registered study with 50–200 seeds/cell, multiple payload classes, realistic channel variants (burst indels, asymmetric substitutions), strong baselines, effect sizes and a simple codec-selection rule.</p>
+        <p><span class="tag amber">B · NEEDS A WET LAB</span> <b>Simulation → wet-lab validation.</b> Fit the simulator to public sequencing error statistics; design a small oligo-pool experiment with a lab; compare predicted vs measured recovery. Needs supervisor, biosafety review and budget.</p>
+        <p><span class="tag blue">C · SOFTWARE-ONLY · SYSTEMS</span> <b>Retrieval &amp; systems model.</b> Replace dictionary lookup with primer/address matching under mismatch and dropout; scale pools to hundreds/thousands of objects; model index loss and end-to-end cost.</p>
+      </div>
+
+      <div class="card">
+        <h2>How to approach a professor (short version)</h2>
+        <ul>
+          <li><b>Target 6–10</b> professors active in the last 2–3 years in coding theory, bioinformatics/DNA storage or storage systems. Read 2–3 recent papers each and check MSc openings.</li>
+          <li><b>Prepare a small package:</b> this one-page brief, a 2-page CV, repository link, report PDF and the 22-slide deck. No huge attachments.</li>
+          <li><b>Send a tailored email under 200 words:</b> name one specific paper of theirs, state what you built with one or two numbers, and ask for a 15-minute online meeting about MSc supervision. Be explicit that it is in-silico.</li>
+          <li><b>Follow up once</b> after 7–10 working days; if no reply, move on. In the meeting, lead with a 3-minute demo, state limitations first, and ask about projects, funding, supervision style and whether a software-only MSc is possible.</li>
+          <li><b>After the meeting:</b> thank them within 24–48 hours, agree one concrete next step, then follow the formal departmental application route.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="ask"><b>Ask:</b> Is one of directions A/B/C a fit for your group, and would you be able to supervise an MSc project starting [term/year]? I would welcome a 15-minute online meeting.</div>
+    <div style="text-align:right; min-width:52mm;"><span class="url">github.com/muhammadumerm95-droid/dna-storage-virtual-lab</span><br>Report: docs/report.pdf · Deck: docs/presentation/</div>
+  </div>
+</div>
+</body>
+</html>
